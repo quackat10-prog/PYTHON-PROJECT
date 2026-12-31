@@ -10,19 +10,19 @@ Vehicle=(input("Write the name of the vehicle"))
 if Vehicle=="Car":
     print("Passenger Limit-7")
     a=int(input("Input the no. of passengers"))
-    if a>=7:
+    if a>7:
       print("Seats Unavailable, Book Again")
     else:print("Preparing your ride. Thankyou for booking",g)
 elif Vehicle=="Bike":
     print("Passenger Limit-1")
     b=int(input("Input the no. of passengers"))
-    if b>=1:
+    if b>1:
       print("Seats Unavailable, Book Again")
     else:print("Preparing your ride. Thankyou for booking",g)
 elif Vehicle=="Train":
     print("Passenger Limit-6")
     c=int(input("Input the no. of passengers"))
-    if c>=6:
+    if c>6:
       print("Seats Unavailable, Book Again")
     else:print("Preparing your ride. Thankyou for booking",g)
 else:print("Invalid Vehicle Selection/Vehicle Not Available")
